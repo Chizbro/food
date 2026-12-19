@@ -1,0 +1,6 @@
+{
+  "secrets": [
+    {"name": "GH_TOKEN", "purpose": "GitHub token for publishing recipe edits"},
+    {"name": "EDIT_TOKEN", "purpose": "password for research (edit) mode"}
+  ]
+}

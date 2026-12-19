@@ -15,7 +15,10 @@ services:
     restart: unless-stopped
     ports:
       - "127.0.0.1:8375:8080"
-    env_file: .env
+    env_file:
+      - .env
+      - path: ~/data/food/food.env
+        required: false
     environment:
       DATA_DIR: /data
       PORT: "8080"
