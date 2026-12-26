@@ -4,7 +4,8 @@
 # Listens only on 127.0.0.1:8375. Caddy on lab1 publishes
 # https://food.tail76da76.ts.net via bind tailscale/food.
 #
-# Secrets live in .env (not committed): EDIT_TOKEN, GH_TOKEN.
+# Settings and secrets (EDIT_TOKEN, GH_TOKEN) live outside the checkout in
+# /home/chizbro/data/food/food.env. There is no .env beside this file.
 
 name: food
 
@@ -16,9 +17,7 @@ services:
     ports:
       - "127.0.0.1:8375:8080"
     env_file:
-      - .env
-      - path: ~/data/food/food.env
-        required: false
+      - /home/chizbro/data/food/food.env
     environment:
       DATA_DIR: /data
       PORT: "8080"

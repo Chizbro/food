@@ -20,7 +20,7 @@ Edits are drafts in localStorage until you Publish. Visitors read the lab's `dat
 ## Deploy (lab1)
 Code is `~/code/food`. Data is `~/data/food/data.json`, mounted in `docker-compose.yml`. Caddy serves `https://food.tail76da76.ts.net` and proxies to `127.0.0.1:8375`.
 
-`~/code/food/.env` (not committed) holds `EDIT_TOKEN` and `GH_TOKEN`. The edit token is the research-mode password. The GitHub token is a fine-grained token with Contents read and write on this repo, used only to commit `data.json`.
+`/home/chizbro/data/food/food.env` (outside the checkout, never committed) holds `EDIT_TOKEN` and `GH_TOKEN`. The edit token is the research-mode password. The GitHub token is a fine-grained token with Contents read and write on this repo, used only to commit `data.json`.
 
 ## Test
 `node test_food.js`
